@@ -48,7 +48,7 @@ permissions:
 jobs:
   renovate:
     name: Renovate
-    uses: nentgroup/viaplay-renovate/.github/workflows/renovate.yml@a94a9fda535f6cd6752c2d21c3fb3188d38aeb59 # main
+    uses: nentgroup/viaplay-renovate/.github/workflows/renovate.yml@main
     with:
       dryRun: ${{ inputs.dryRun || 'null' }}
       logLevel: ${{ inputs.logLevel || 'debug' }}
